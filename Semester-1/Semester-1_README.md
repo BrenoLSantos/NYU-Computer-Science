@@ -1,4 +1,5 @@
 **Programming Fundamentals with Python**
+
 The first semester focused on developing a foundation in programming and computational thinking using Python. The coursework introduced fundamental programming concepts, problem-solving techniques, data structures, and basic software development practices.
 
 ## 1. Introduction to Programming
