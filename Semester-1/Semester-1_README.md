@@ -2,13 +2,7 @@
 
 The first semester focused on developing a foundation in programming and computational thinking using Python. The coursework introduced fundamental programming concepts, problem-solving techniques, data structures, and basic software development practices.
 
-## 1. Introduction to Programming
-- Computers and programming concepts
-- Programming languages
-- Python and the IDLE interpreter
-- Introduction to the development environment
-
-## 2. Python Basics
+## 1. Python Basics
 - Installing and configuring Python
 - IDLE Integrated Development Environment (IDE)
 - Writing the first program (`print("Hello, World!")`)
@@ -16,7 +10,7 @@ The first semester focused on developing a foundation in programming and computa
 - Strings and string literals
 - Variables
 
-## 3. Variables, Data Types & Operations
+## 2. Variables, Data Types & Operations
 - User input with `input()`
 - Numeric literals and mathematical operations
 - Data types: `str`, `int`, and `float`
@@ -26,7 +20,7 @@ The first semester focused on developing a foundation in programming and computa
 - Debugging with IDLE
 - String and number formatting
 
-## 4. Control Structures & Conditional Statements
+## 3. Control Structures & Conditional Statements
 - Sequence, selection, and iteration
 - One-way selection (`if`)
 - Two-way selection (`if`, `else`)
@@ -38,7 +32,7 @@ The first semester focused on developing a foundation in programming and computa
 - String comparisons
 - Generating random numbers with the `random` module
 
-## 5. Repetition Structures & Loops
+## 4. Repetition Structures & Loops
 - Condition-controlled loops (`while`)
 - Count-controlled loops (`for`)
 - The `break` and `continue` statements
@@ -53,7 +47,7 @@ The first semester focused on developing a foundation in programming and computa
 - Reverse iteration
 - Nested loops
 
-## 6. Functions & Modules
+## 5. Functions & Modules
 - Defining functions with `def`
 - Variable scope: global vs. local
 - Passing arguments to functions
@@ -62,28 +56,28 @@ The first semester focused on developing a foundation in programming and computa
 - Input, Processing, Output (IPO) notation
 - Modules and modular program design
 
-## 7. Working with Text
+## 6. Working with Text
 - String manipulation
 - Processing text-based data
 - String slicing
 - Obtaining string data from the web
 
-## 8. Lists & Data Structures
+## 7. Lists & Data Structures
 - Creating and working with lists
 - Sorting lists
 - Finding maximum and minimum values
 - Unpacking strings into lists
 
-## 9. File Input & Output
+## 8. File Input & Output
 - Reading data from files
 - Writing data to files
 - Basic file handling
 
-## 10. Dictionaries
+## 9. Dictionaries
 - Dictionary fundamentals
 - Working with key-value pairs
 - Accessing and manipulating dictionary data
 
-## 11. Introduction to Object-Oriented Programming
+## 10. Introduction to Object-Oriented Programming
 - Fundamental object-oriented programming concepts
 - Introduction to classes and objects
