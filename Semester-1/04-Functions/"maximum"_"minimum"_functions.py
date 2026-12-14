@@ -2,8 +2,6 @@
 # The first returns the larger of the two values
 # The second returns the smaller of the two values
 # If a == b, return either of them
-# Don't use print() to display the output, just use the return keyword
-# Don't use input() function to receive user's arguments, put your own
 def maximum(a, b):
     # Include IPO Docstrings to explain each function in the beginning of it
     """Returns the greater value of two given arguments (a, b)
