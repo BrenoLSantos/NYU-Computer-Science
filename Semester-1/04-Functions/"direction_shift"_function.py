@@ -1,4 +1,3 @@
-# this exercise uses the characters values (index) based on the ASCII table
 def direction_shift(word, direction):
     """Shifts every character in a string one position to the left or right.
 
