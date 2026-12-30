@@ -63,8 +63,7 @@ else:
                     print(f"{all_names[index]} has a BMI of {bmi:.2f}")
                     break
                 print("Person not found. Please enter a valid CPF.")
-        # BMR (male): 10 * weight (kg) + 6.25 * height (cm) - 5 * age (years) + 5
-        # BMR (female): 10 * weight (kg) + 6.25 * height (cm) - 5 * age (years) - 161
+        # BMR : 10 * weight (kg) + 6.25 * height (cm) - 5 * age (years) + 5
         
         elif mode == "BMR":
             while True:
