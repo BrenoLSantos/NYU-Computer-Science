@@ -1,4 +1,5 @@
-CLASS NOTES OF FUNCTION DEFINITION: beyond the built-in functions, Python allows the user to build their own differentiated functions
+_CLASS NOTES ON FUNCTION DEFINITION_
+Beyond the built-in functions, Python allows the user to build their own differentiated functions
 1) the initial structure for function definition is 'def function_name(parameter1, parameter2):'
    - The process is always started by the 'def' keyword, followed by the function name (recommended to use snake case), and its parameters (each for those for an expected argument when the function is called in the program)
 2) IPO docstring: between the use of head of the function and its operations body, it's highly recommend to add the Input-Processing-Output docummentation of the function
